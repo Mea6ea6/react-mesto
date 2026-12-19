@@ -20,7 +20,20 @@ a protected main page. It talks to the course's shared sandbox API (cards, profi
 It is a learning project.
 
 ## Screenshots
-Screenshots are not included yet.
+<table>
+  <tr>
+    <td><img src="docs/screenshots/home-desktop.png" alt="Main page, desktop"></td>
+    <td><img src="docs/screenshots/home-mobile.png" width="260" alt="Main page, mobile"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/edit-profile-desktop.png" alt="Edit profile popup"></td>
+    <td><img src="docs/screenshots/image-popup-desktop.png" alt="Image popup"></td>
+  </tr>
+</table>
+
+<img src="docs/screenshots/login-desktop.png" width="480" alt="Login page">
+
+<sub>Screenshots use invented demo data and generated pictures (the course API was mocked).</sub>
 
 ## Features
 - Profile: edit name and description, change the avatar.
